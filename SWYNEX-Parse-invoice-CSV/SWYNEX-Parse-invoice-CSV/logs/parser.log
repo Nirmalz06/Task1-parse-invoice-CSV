@@ -1,0 +1,13 @@
+2026-12-09 00:05:51,604 - INFO - Parsing completed. Valid: 160, Invalid: 0
+2026-12-09 00:15:15,301 - ERROR - CSV header does not match expected fields.
+2026-12-09 00:16:16,802 - ERROR - Row 3 rejected: Quantity must be positive | Data: {'invoice_id': 'INV002', 'date': '2026-12-02', 'customer_code': 'CUST002', 'quantity': '0', 'unit_price': '300', 'tax_rate': '12'}
+2026-12-09 00:16:16,803 - INFO - Parsing completed. Valid: 2, Invalid: 1
+2026-12-09 00:16:30,862 - ERROR - Row 3 rejected: Quantity must be positive | Data: {'invoice_id': 'INV002', 'date': '2026-12-02', 'customer_code': 'CUST002', 'quantity': '0', 'unit_price': '300', 'tax_rate': '12'}
+2026-12-09 00:16:30,863 - INFO - Parsing completed. Valid: 2, Invalid: 1
+2026-12-09 00:19:49,927 - ERROR - CSV header does not match expected fields.
+2026-12-09 00:21:01,616 - ERROR - CSV header does not match expected fields.
+2026-12-09 00:24:24,158 - ERROR - CSV header does not match expected fields.
+2026-12-09 00:24:38,329 - ERROR - Input CSV file is empty.
+2026-12-09 00:24:50,918 - ERROR - Input CSV file is empty.
+2026-12-09 00:47:30,569 - INFO - Parsing completed. Valid: 160, Invalid: 0
+2026-12-09 17:27:48,793 - INFO - Parsing completed. Valid: 160, Invalid: 0
